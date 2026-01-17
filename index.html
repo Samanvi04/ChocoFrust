@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chocolate Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Video Background -->
+  <div class="video-bg">
+    <video autoplay muted loop>
+      <source src="generated_video.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+   
+  </section>
+
+  <!-- Order Section -->
+  <section id="menu" class="menu">
+    <h2>Order Your Favorites 🍫</h2>
+
+    <div class="items">
+      <div class="item">
+        <h3>Chocolate Ice Cream</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Chocolate Ice Cream',120)">Order</button>
+      </div>
+
+      <div class="item">
+        <h3>Dark Chocolate Bar</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Dark Chocolate Bar',80)">Order</button>
+      </div>
+
+      <div class="item">
+        <h3>Chocolate Sundae</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Chocolate Sundae',150)">Order</button>
+      </div>
+    </div>
+
+    <div class="cart">
+      <h3>Your Order</h3>
+      <ul id="cart-list"></ul>
+      <p><strong>Total: ₹<span id="total">0</span></strong></p>
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
